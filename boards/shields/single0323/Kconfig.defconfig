@@ -1,0 +1,16 @@
+if SHIELD_SINGLE0323_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "single0323"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_SINGLE0323_LEFT || SHIELD_SINGLE0323_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif

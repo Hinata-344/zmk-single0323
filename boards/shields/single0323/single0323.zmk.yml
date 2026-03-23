@@ -1,0 +1,11 @@
+file_format: "1"
+id: single0323
+name: single0323
+type: shield
+requires: [seeed_xiao]
+features:
+  - keys
+  - studio
+siblings:
+  - single0323_left
+  - single0323_right
